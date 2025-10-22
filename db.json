@@ -1,0 +1,18 @@
+{
+  "coins": [
+    {
+      "id": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "price": "67000",
+      "trend": "🔥"
+    },
+    {
+      "id": 2,
+      "name": "Ethereum",
+      "symbol": "ETH",
+      "price": "3800",
+      "trend": "🚀"
+    }
+  ]
+}
