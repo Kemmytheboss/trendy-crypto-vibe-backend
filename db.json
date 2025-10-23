@@ -1,18 +1,47 @@
 {
-  "coins": [
+  "portfolio": [
     {
       "id": 1,
       "name": "Bitcoin",
       "symbol": "BTC",
-      "price": "67000",
-      "trend": "🔥"
+      "amount": 0.25,
+      "buyPrice": 27000,
+      "currentPrice": 34500,
+      "trend": "🚀"
     },
     {
       "id": 2,
       "name": "Ethereum",
       "symbol": "ETH",
-      "price": "3800",
-      "trend": "🚀"
+      "amount": 1.5,
+      "buyPrice": 1800,
+      "currentPrice": 2000,
+      "trend": "🔥"
+    },
+    {
+      "id": 3,
+      "name": "Solana",
+      "symbol": "SOL",
+      "amount": 10,
+      "buyPrice": 20,
+      "currentPrice": 35,
+      "trend": "⬆️"
+    },
+    {
+      "id": 4,
+      "name": "Dogecoin",
+      "symbol": "DOGE",
+      "amount": 1500,
+      "buyPrice": 0.07,
+      "currentPrice": 0.12,
+      "trend": "💎"
     }
+  ],
+
+  "watchlist": [
+    { "id": 1, "symbol": "XRP", "note": "Watching for breakout" },
+    { "id": 2, "symbol": "MATIC", "note": "Layer 2 scaling trend" },
+    { "id": 3, "symbol": "ADA", "note": "Long-term staking potential" },
+    { "id": 4, "symbol": "AVAX", "note": "Strong DeFi ecosystem" }
   ]
 }
