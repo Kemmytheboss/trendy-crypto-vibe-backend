@@ -1,7 +1,7 @@
 {
   "portfolio": [
     {
-      "id": 1,
+      "id": "1",
       "name": "Bitcoin",
       "symbol": "BTC",
       "amount": 0.25,
@@ -10,7 +10,7 @@
       "trend": "🚀"
     },
     {
-      "id": 2,
+      "id": "2",
       "name": "Ethereum",
       "symbol": "ETH",
       "amount": 1.5,
@@ -19,7 +19,7 @@
       "trend": "🔥"
     },
     {
-      "id": 3,
+      "id": "3",
       "name": "Solana",
       "symbol": "SOL",
       "amount": 10,
@@ -28,20 +28,44 @@
       "trend": "⬆️"
     },
     {
-      "id": 4,
+      "id": "4",
       "name": "Dogecoin",
       "symbol": "DOGE",
       "amount": 1500,
       "buyPrice": 0.07,
       "currentPrice": 0.12,
       "trend": "💎"
+    },
+    {
+      "id": "20d7",
+      "name": "PEPE",
+      "symbol": "PEPE",
+      "amount": 0.1,
+      "buyPrice": 0.00000683,
+      "currentPrice": 0.00000683,
+      "trend": "Neutral ⚖️"
     }
   ],
-
   "watchlist": [
-    { "id": 1, "symbol": "XRP", "note": "Watching for breakout" },
-    { "id": 2, "symbol": "MATIC", "note": "Layer 2 scaling trend" },
-    { "id": 3, "symbol": "ADA", "note": "Long-term staking potential" },
-    { "id": 4, "symbol": "AVAX", "note": "Strong DeFi ecosystem" }
+    {
+      "id": "1",
+      "symbol": "XRP",
+      "note": "Watching for breakout"
+    },
+    {
+      "id": "2",
+      "symbol": "MATIC",
+      "note": "Layer 2 scaling trend"
+    },
+    {
+      "id": "3",
+      "symbol": "ADA",
+      "note": "Long-term staking potential"
+    },
+    {
+      "id": "4",
+      "symbol": "AVAX",
+      "note": "Strong DeFi ecosystem"
+    }
   ]
 }
